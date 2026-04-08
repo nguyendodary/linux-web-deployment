@@ -1,0 +1,21 @@
+# ── Secrets & local overrides ─────────────────────────────────
+.env.deploy.local
+app/.env
+
+# ── SSL certificates (contain private key) ────────────────────
+ssl/*.pem
+
+# ── Laravel runtime / generated files ────────────────────────
+app/vendor/
+app/storage/logs/*.log
+app/storage/framework/cache/data/
+app/storage/framework/sessions/
+app/storage/framework/views/
+app/bootstrap/cache/*.php
+
+# ── OS / editor noise ─────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
